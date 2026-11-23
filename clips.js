@@ -99,6 +99,14 @@ const tags = [
 
 var clips = [
     {
+        "hed" : "A little-known law could upend the dairy industry",
+        "dek" : "California grants animals the right to exercise. Will the state finally enforce it?",
+        "date" : "2026-11-11",
+        "link" : "https://www.vox.com/future-perfect/510168/dairy-calves-extreme-confinement-hettinga-lawsuit",
+        "outlet" : "Vox",
+        "tags" : "ffaar, policy"
+    },
+    {
         "hed" : "Los Angeles is about to test a new kind of housing politics",
         "dek" : "The city ousts its NIMBY mayor for a democratic socialist YIMBY.",
         "date" : "2026-11-06",
