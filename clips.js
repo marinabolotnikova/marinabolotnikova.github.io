@@ -99,6 +99,30 @@ const tags = [
 
 var clips = [
     {
+        "hed" : "RFK Jr.’s new ultra-processed food definition could change our food without making it any healthier",
+        "dek" : "The revealing absurdity of the government’s latest dietary villain.",
+        "date" : "2026-12-04",
+        "link" : "https://www.vox.com/future-perfect/510168/dairy-calves-extreme-confinement-hettinga-lawsuit",
+        "outlet" : "Vox",
+        "tags" : "science, meat-less, policy"
+    },
+    {
+        "hed" : "Americans love trains. Imagine if we had good ones.",
+        "dek" : "The Amtrak is better than you think — and getting better.",
+        "date" : "2026-11-30",
+        "link" : "https://www.vox.com/future-perfect/510168/dairy-calves-extreme-confinement-hettinga-lawsuit",
+        "outlet" : "Vox",
+        "tags" : "urbanism, policy"
+    },
+    {
+        "hed" : "Stop eating turkey and start enjoying Thanksgiving",
+        "dek" : "The Thanksgiving turkey is miserable. So is everyone eating it. Here’s what to make instead.",
+        "date" : "2026-11-25",
+        "link" : "https://www.vox.com/future-perfect/510168/dairy-calves-extreme-confinement-hettinga-lawsuit",
+        "outlet" : "Vox",
+        "tags" : "meat-less, ffaar"
+    },
+    {
         "hed" : "A little-known law could upend the dairy industry",
         "dek" : "California grants animals the right to exercise. Will the state finally enforce it?",
         "date" : "2026-11-11",
